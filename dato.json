@@ -1190,10 +1190,11 @@
     "name": "⚽🇵🇾 EVENTOS EN VIVO",
     "samples": [
       {
-        "name": "TIG SPORTS",
-        "url": "jIrGq46A1v3RJFKfQ2pccujvlPJqrqZC+FMrj9krk5EHoqS6p+8vEekDmBKY0dAl3K7aN04uH5kI/KoDDX24ULgijCw3XkLdx5+w6x90HsiQnFKIv3AXl5R8cmfgyenf6NRyX9C7jh/0/NJ1DzoXt/BIYbKRYo4t9bVHB9NT0Wsf+peA6auz05d+W/PajF0ncuBgVyoBGS+LouwP0UgAm/BwXxEGPOEHfb5PVQWueGRZ/y5WxBrN0EPLihpWu4X0bpgb2nPTtwrpVKZp4swYnZDTNYjb2Gr52fHyZc9Riw1t8pAhBJOkSEIGqOvi0K4flRUmavVjId7C1x+CXIaW7YEekPJaCeisbhHEcrmO9BDNGvQFdafSRdJhQqvcykHDBJ2IlJ4kgZ9pUjDU6U96Ig==",
-        "type": "HLS",
-        "icono": "https://i.postimg.cc/VsBhdSTj/unnamed-1.png"
+        "name": "TIGO 24/7",
+        "url": "jIrGq46A1v3RJFKfQ2pccujvlPJqrqZC+FMrj9krk5G+gSIeaiu21v2OqSa3S1i7WVc32rqW9ZHnxt3AeynVzIYtBBKIE3moGI4wjN4wkLvXIFlaqipVnJI9SCeTis7+SJQSX5+//gsbXNXD8u3U34OqFlLK+zm5DT9oXzVRSY/crto3Ti4fmQj8qgMNfbhQ8edCkj/knKw0TZQfVqFHtTva8NDXHQmRxHpabPqR5ofSWSMWyYDc/zSF6KGh3ebJLMouhTK447lRn8uThFeGjbRilrHqI0YethAkuJhfnj9arZx+jvxNLfxDTPxKf3TB6BT0l6aVaexo6BaHvfhTdLxDo73asd3yB901MpVFQvJGiY1nZfdk82aNvxl1nY2FpZxcBswrT+W7UEq4WHk3CQ==",
+        "type": "CLEARKEY",
+        "icono": "https://i.postimg.cc/VsBhdSTj/unnamed-1.png",
+       "drm_license_uri": "5k3plTa2rCEgHbwuovXNaQywPTzgR7SFohPptorUClk/jKn5K5T71eREUmldwq8g0XgD8l0GY1vux2wTvrKp9KJNxM1saBq6jdhPS8l0BpsmVdGY7712gXaePencpJm61sf2kzt2XLW4YOt8dD4y3XgXgZmuBO6Feq3UNbWJ27Y="
       },
       {
         "name": "TIG SPORTS 2",
@@ -1216,24 +1217,18 @@
         "drm_license_uri": "5k3plTa2rCEgHbwuovXNaQywPTzgR7SFohPptorUClk/jKn5K5T71eREUmldwq8g0XgD8l0GY1vux2wTvrKp9KJNxM1saBq6jdhPS8l0BpsmVdGY7712gXaePencpJm61sf2kzt2XLW4YOt8dD4y3XgXgZmuBO6Feq3UNbWJ27Y="
       },
       {
-        "name": "TIG SPORTS+",
-        "url": "swrvRg4Bn+M7Y/Hx+R2c66MWIVFOvDISWrg2uBI95tcMC42O1VZEb//z/OThVbwdZY6Gfqs944LLO2kNX1YWLA==",
+        "name": "TIGO A",
+        "url": "jIrGq46A1v3RJFKfQ2pccujvlPJqrqZC+FMrj9krk5EHoqS6p+8vEekDmBKY0dAl3K7aN04uH5kI/KoDDX24ULgijCw3XkLdx5+w6x90HsiQnFKIv3AXl5R8cmfgyenffIqRmF/MxdaAfs8BppTj2CuEFmzJYy+tU8foT2vLJjVNNKQ5ZzXlKRSWnGTINsqonEzTUc6A/BufUXwe/Tb8j+ka1c7QoLMH9so6Qp6139axH42xj5HrssTqRkysuYZZ3RhCAFEE85vZmfniKZzLSlHhAapI5Z5CnvW3WHKJHlQPzL89Wxut0V6zQo/1v+niG1pXd1j/Wl1nhAMYlvJi9tFFxdt8r+7C44dYakQu7AiBkUKGiU3IgnPT2mOkt0UnHSLApa3N6LDFdhzW4arpuw==",
         "type": "HLS",
-        "icono": "https://i.postimg.cc/VsBhdSTj/unnamed-1.png",
-        "drm_license_uri": "5k3plTa2rCEgHbwuovXNaQywPTzgR7SFohPptorUClk/jKn5K5T71eREUmldwq8g0XgD8l0GY1vux2wTvrKp9KJNxM1saBq6jdhPS8l0BpsmVdGY7712gXaePencpJm61sf2kzt2XLW4YOt8dD4y3XgXgZmuBO6Feq3UNbWJ27Y="
+        "icono": "https://i.postimg.cc/VsBhdSTj/unnamed-1.png"
       },
       {
-        "name": "TIG SPORTS mp py",
-        "url": "6Ji4+Hl9nxB8r3v96JTTENDj9eGbldWNRJ+OJerlce2X0twOXiSM7ELJW/DuwjroInzjwvPWkrLXTrvaEeL4bwVR/zJQiPTryfg1+xuGtdgyfLMGTlXRmJt5ha/am7Z4",
+        "name": "TIGO 24/7 V",
+        "url": "H20TD4cCl23qlKUrUWQV4qD6D0oZrId7CU1iiVkD4zQi60gEVnFid7kPfN3T0M1H",
         "type": "CLEARKEY",
-        "icono": "https://app.femon.net/streamvault/panel-banners/img/6aac8c7eac8564.07546335.png",
-        "drm_license_uri": "+pbG4BnXYeUPKF/ypQ73GWq1tKS7Degxtu2g23Hh5jxXFcI+2oxuZHptH2OmFiNfA+JdYZ3OdSEffMQvF3VvmAWR022sJtP0Sef9SVouaC6VfInTYEQ0atw8Qdbe3jJiWvbuBLrv3cw1ou/F7DNSVA==",
-        "headers": {
-          "Origin": "0jBiMWIgKi5dX93cmmHQxuGTPWoqDGkZdOlUzUdbQY8=",
-          "Referer": "0jBiMWIgKi5dX93cmmHQxu9cOQNqT8hi9sKld9jZ2xI=",
-          "User-Agent": "DWH2FHwBHn18qe4LzjVOzLxQ8skt4192tgRJAt6/EiTPowL9JVuRA1iw6OZXYRb6Gn7bR5vqbEOLbtv5/kFEDZoe3MZnY+hKP9kBATpwc0LBVDXX6CXvGXSDjoCi6YDcAKjz2Jyt7kVe2uJi7Nu5Aw=="
-        }
-      },
+        "icono": "https://i.postimg.cc/VsBhdSTj/unnamed-1.png",
+        "drm_license_uri": "5k3plTa2rCEgHbwuovXNaQywPTzgR7SFohPptorUClk/jKn5K5T71eREUmldwq8g0XgD8l0GY1vux2wTvrKp9KJNxM1saBq6jdhPS8l0BpsmVdGY7712gXaePencpJm61sf2kzt2XLW4YOt8dD4y3XgXgZmuBO6Feq3UNbWJ27Y="
+      }
       {
         "name": "TIG SPORTS RM",
         "url": "UIUxPftSZqxBPbf+dKCqkISVH1Hh/6Op8FHqL1F+QwzQHNf0MLv4b6pzNPZaMftp4K7lcfRPglJBXlNJB82jj4qs6sOnTTET5JkCYjQaK7whS3c+bSHzcddcdbVAWR7T2KEqp/zO84ePljPC+XCdo8g2li0e0YisMly9VCh/QXH8isz3ToFsmd+xFuHDWGNv",
